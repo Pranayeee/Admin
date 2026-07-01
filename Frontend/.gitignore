@@ -1,0 +1,12 @@
+cat > .gitignore << 'EOF'
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+dist/
+build/
+*.log
+EOF
